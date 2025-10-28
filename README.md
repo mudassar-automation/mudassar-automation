@@ -79,7 +79,7 @@ Automatically checks your Cal.com availability and helps users book or reschedul
 ---
 
 ## 📫 Connect With Me
-💼 [LinkedIn](https://linkedin.com/in/muhammadmudassar)  
+💼 [LinkedIn][(https://www.linkedin.com/in/muhammad-mudassar1220/)
 📧 Email: muhammadmudassar1220@gmail.com
 
 ---
