@@ -69,11 +69,3 @@ I am a production-focused **AI Systems & Backend Engineer** specializing in depl
   * **Agentic AI Architecture** (LangChain, LangGraph)
   * **Enterprise Private AI Systems** (Local RAG Models, Vector DB Tuning)
   * **Cloud Backend Deployments** (FastAPI, Docker Registry, AWS App Runner)
-
----
-
-### ⚙️ GitHub Profile Statistics
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=mudassar-automation&show_icons=true&theme=tokyonight" alt="Mudassar's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mudassar-automation&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
