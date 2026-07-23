@@ -42,22 +42,22 @@ I am a production-focused **AI Systems & Backend Engineer** specializing in depl
 ### 🚀 Production Projects & Case Studies
 
 #### 🩺 AI Clinical Documentation Assistant
-> **Role:** AI Backend Engineer | **Tech Stack:** Python, FastAPI, PostgreSQL, Deepgram, Google Gemini, AWS
+> 🛠️ **Role:** AI Backend Engineer | ⚡ **Tech Stack:** Python, FastAPI, PostgreSQL, Deepgram, Google Gemini, AWS
 * **Consultation Transcription Engine:** Implemented real-time streaming audio pipelines with Deepgram API for doctor-patient discussions.
 * **SOAP Note Structuring:** Formulated agentic parsing pipelines with Google Gemini to extract complex medical metadata and compile standard clinical SOAP documentation.
 
 #### 🔒 Enterprise Private AI Platform
-> **Role:** AI Systems Engineer | **Tech Stack:** Python, FastAPI, Docker, Ollama, vLLM, PostgreSQL, Qdrant, RAG
+> 🛠️ **Role:** AI Systems Engineer | ⚡ **Tech Stack:** Python, FastAPI, Docker, Ollama, vLLM, PostgreSQL, Qdrant, RAG
 * **Local Inference Deployment:** Configured local runtime systems using Docker, Ollama, and vLLM to scale resource usage dynamically.
 * **Private Data RAG:** Deployed vector matching clusters using Qdrant and pgVector to interface with secure local knowledge vaults.
 
 #### 🧪 Laboratory Intelligence Platform
-> **Role:** Backend AI Developer | **Tech Stack:** Python, FastAPI, PostgreSQL, Google Gemini, AWS
+> 🛠️ **Role:** Backend AI Developer | ⚡ **Tech Stack:** Python, FastAPI, PostgreSQL, Google Gemini, AWS
 * **Medical Report Extractor:** Developed custom regex/LLM pipeline components that parse PDF medical diagnostic lab reports.
 * **Insight Generation:** Created predictive parsing agents to identify lab biomarker anomalies and deliver formatted medical summaries.
 
 #### 🏥 Clinical Decision Support System (CDSS)
-> **Role:** AI Systems Engineer | **Tech Stack:** Python, FastAPI, AI Workflows, Healthcare Systems
+> 🛠️ **Role:** AI Systems Engineer | ⚡ **Tech Stack:** Python, FastAPI, AI Workflows, Healthcare Systems
 * **Real-time Patient Analysis:** Developed APIs linking live patient EHR profiles to predictive models to validate treatment compliance.
 
 ---
@@ -74,6 +74,6 @@ I am a production-focused **AI Systems & Backend Engineer** specializing in depl
 
 ### ⚙️ GitHub Profile Statistics
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=mudassar-automation&show_icons=true&theme=tokyonight&count_private=true" alt="Mudassar's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=mudassar-automation&show_icons=true&theme=tokyonight" alt="Mudassar's GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mudassar-automation&layout=compact&theme=tokyonight" alt="Top Languages" />
 </p>
